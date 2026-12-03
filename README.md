@@ -80,7 +80,8 @@ Python, pandas, NumPy, Matplotlib, Seaborn, scikit-learn, Jupyter Notebook, expl
 
 ## Portfolio materials
 
-The sanitised project report and HTML notebook export are prepared for upload. The HTML is a static showcase of the original analysis, code, charts and outputs rather than an executable notebook.
+- [Read the project report (PDF)](hotel-booking-cancellation-project-report.pdf)
+- [Download the HTML analysis](https://raw.githubusercontent.com/powerfoofoo/hotel-booking-cancellation/main/hotel-booking-cancellation-code.html) to view the original code, charts and model outputs in a browser.
 
 ## Limitations
 
